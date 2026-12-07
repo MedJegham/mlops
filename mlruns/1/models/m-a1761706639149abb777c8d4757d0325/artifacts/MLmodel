@@ -1,0 +1,24 @@
+artifact_path: file:///C:/Med/Polytech/MLOps/Tp1/mlruns/1/models/m-a1761706639149abb777c8d4757d0325/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.17.1
+model_id: m-a1761706639149abb777c8d4757d0325
+model_size_bytes: 1818301
+model_uuid: m-a1761706639149abb777c8d4757d0325
+prompts: null
+run_id: 4e3cf28caba540ac8fc2959376be42a1
+utc_time_created: '2026-11-10 08:33:15.520027'
